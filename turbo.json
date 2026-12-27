@@ -6,7 +6,7 @@
   },
   "globalEnv": ["CI", "PORT"],
   "globalPassThroughEnv": ["pnpm_config_verify_deps_before_run"],
-  "tasks": {
+  "tasks": {   
     "build": {
       "dependsOn": ["^build"],
       "env": [
